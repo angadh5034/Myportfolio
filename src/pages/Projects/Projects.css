@@ -1,0 +1,92 @@
+.projects-section {
+  gap: var(--gutter-lg);
+}
+
+.projects-header {
+  gap: 4px;
+}
+
+.projects-heading {
+  color: var(--light-on-surface);
+}
+
+.projects-grid {
+  --bs-gutter-x: var(--gutter-lg);
+  --bs-gutter-y: var(--gutter-lg);
+}
+
+.project-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  padding: var(--gutter-lg);
+  box-shadow: var(--shadow-sm);
+  gap: var(--gutter-lg);
+  transition: box-shadow var(--duration-state-change) var(--ease-state-change),
+    transform var(--duration-state-change) var(--ease-state-change);
+}
+
+.project-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.project-card-body {
+  gap: var(--gutter-md);
+}
+
+.project-image {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-low);
+}
+
+.project-title {
+  color: var(--light-on-surface);
+}
+
+.project-bullets {
+  padding-left: 20px;
+  list-style-type: disc;
+  gap: 4px;
+  color: var(--light-on-surface-variant);
+}
+
+.project-card-footer {
+  padding-top: var(--gutter-md);
+  border-top: 1px solid var(--light-outline-variant);
+  gap: var(--gutter-sm);
+}
+
+.project-tags {
+  gap: 6px;
+}
+
+.project-tag {
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--light-surface-container-low);
+  border: 1px solid var(--light-outline-variant);
+  color: var(--light-secondary);
+}
+
+.project-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--radius-default);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  color: var(--light-on-surface);
+  transition: border-color var(--duration-state-change) var(--ease-state-change),
+    color var(--duration-state-change) var(--ease-state-change);
+}
+
+.project-github-link:hover,
+.project-github-link:focus-visible {
+  border-color: var(--light-primary);
+  color: var(--light-primary);
+}

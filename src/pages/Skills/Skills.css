@@ -1,0 +1,64 @@
+.skills-section {
+  gap: var(--gutter-lg);
+}
+
+.skills-header {
+  gap: 4px;
+}
+
+.skills-heading {
+  color: var(--light-on-surface);
+}
+
+.skills-grid {
+  --bs-gutter-x: var(--gutter-md);
+  --bs-gutter-y: var(--gutter-md);
+}
+
+.skill-card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  padding: var(--gutter-lg);
+  box-shadow: var(--shadow-sm);
+  gap: var(--gutter-md);
+  transition: box-shadow var(--duration-state-change) var(--ease-state-change),
+    transform var(--duration-state-change) var(--ease-state-change);
+}
+
+.skill-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.skill-card-header {
+  gap: 10px;
+  color: var(--light-primary);
+}
+
+.skill-icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-default);
+  background-color: var(--light-surface-container-low);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.skill-card-title {
+  color: var(--light-on-surface);
+}
+
+.skill-badge-list {
+  gap: 8px;
+}
+
+.skill-badge {
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--light-surface-container-low);
+  border: 1px solid var(--light-outline-variant);
+  color: var(--light-on-surface);
+}

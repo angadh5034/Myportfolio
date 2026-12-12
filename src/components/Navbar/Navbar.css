@@ -1,0 +1,118 @@
+.site-header {
+  z-index: 40;
+  background-color: rgba(18, 18, 18, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--light-outline-variant);
+}
+
+.site-header-inner {
+  height: 64px;
+}
+
+.brand-link {
+  gap: 10px;
+  font-family: var(--font-headline);
+  color: var(--light-on-surface);
+}
+
+.brand-link:hover {
+  color: var(--light-on-surface);
+}
+
+.brand-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-default);
+  background-color: var(--light-primary);
+  color: var(--light-on-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-headline);
+}
+
+.desktop-nav {
+  gap: 24px;
+}
+
+.desktop-nav-link {
+  color: var(--light-on-surface-variant);
+  transition: color var(--duration-state-change) var(--ease-state-change);
+}
+
+.desktop-nav-link:hover,
+.desktop-nav-link:focus-visible {
+  color: var(--light-primary);
+}
+
+.nav-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: var(--radius-default);
+  background-color: var(--light-primary);
+  color: var(--light-on-primary);
+  border: none;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--duration-state-change) var(--ease-state-change);
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .nav-resume-btn {
+    padding: 8px 16px;
+  }
+}
+
+.nav-resume-btn:hover,
+.nav-resume-btn:focus-visible {
+  background-color: var(--light-primary-container);
+  color: var(--light-on-primary);
+}
+
+.nav-resume-btn:focus-visible {
+  outline: 2px solid var(--light-primary);
+  outline-offset: 2px;
+}
+
+.nav-download-icon {
+  font-size: 18px;
+}
+
+.mobile-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-default);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  color: var(--light-on-surface);
+  transition: border-color var(--duration-state-change) var(--ease-state-change);
+  cursor: pointer;
+}
+
+.mobile-menu-btn:hover {
+  border-color: var(--light-primary);
+}
+
+.mobile-nav-drawer {
+  border-top: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  padding: var(--gutter-md);
+}
+
+.mobile-nav-link {
+  padding: 8px 12px;
+  border-radius: var(--radius-default);
+  color: var(--light-on-surface);
+  transition: background-color var(--duration-state-change) var(--ease-state-change);
+}
+
+.mobile-nav-link:hover {
+  background-color: var(--light-surface-container-low);
+  color: var(--light-on-surface);
+}

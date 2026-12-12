@@ -1,0 +1,77 @@
+.education-grid {
+  --bs-gutter-x: var(--gutter-lg);
+  --bs-gutter-y: var(--gutter-lg);
+}
+
+.education-col {
+  gap: var(--gutter-md);
+}
+
+.education-header {
+  gap: 4px;
+}
+
+.education-heading {
+  color: var(--light-on-surface);
+}
+
+.education-list {
+  gap: var(--gutter-md);
+}
+
+.education-card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  padding: var(--gutter-lg);
+  box-shadow: var(--shadow-sm);
+  gap: 8px;
+}
+
+.education-card-title {
+  color: var(--light-on-surface);
+}
+
+.education-year-pill {
+  padding: 2px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--light-surface-container-low);
+  border: 1px solid var(--light-outline-variant);
+  color: var(--light-primary);
+}
+
+.education-institution {
+  color: var(--light-on-surface-variant);
+}
+
+.education-score {
+  color: var(--light-secondary);
+}
+
+.internship-card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  padding: var(--gutter-lg);
+  box-shadow: var(--shadow-sm);
+  gap: 12px;
+}
+
+.internship-grade-pill {
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--light-secondary-container);
+  color: var(--light-on-secondary-container);
+}
+
+.internship-company {
+  color: var(--light-primary);
+}
+
+.internship-dates {
+  color: var(--light-on-surface-variant);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

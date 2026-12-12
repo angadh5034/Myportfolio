@@ -1,0 +1,98 @@
+.home-grid {
+  --bs-gutter-x: var(--gutter-xl);
+  --bs-gutter-y: var(--gutter-xl);
+}
+
+.home-content {
+  gap: var(--gutter-lg);
+}
+
+.hero-badge {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background-color: var(--light-secondary);
+}
+
+.hero-badge-text {
+  color: var(--light-secondary);
+}
+
+.hero-title {
+  color: var(--light-on-surface);
+  text-wrap: balance;
+}
+
+.hero-subtitle {
+  color: var(--light-on-surface-variant);
+  max-width: 65ch;
+  text-wrap: pretty;
+}
+
+.hero-actions {
+  gap: var(--gutter-md);
+  padding-top: 8px;
+}
+
+.hero-socials {
+  gap: var(--gutter-md);
+  padding-top: 8px;
+}
+
+.hero-social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  color: var(--light-on-surface);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--duration-state-change) var(--ease-state-change),
+    color var(--duration-state-change) var(--ease-state-change);
+}
+
+.hero-social-pill:hover,
+.hero-social-pill:focus-visible {
+  border-color: var(--light-primary);
+  color: var(--light-primary);
+}
+
+.hero-profile-card {
+  max-width: 28rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  padding: var(--gutter-md);
+  box-shadow: var(--shadow-md);
+}
+
+.hero-profile-card-footer {
+  padding-top: var(--gutter-md);
+}
+
+.hero-profile-name {
+  color: var(--light-on-surface);
+}
+
+.hero-profile-meta {
+  color: var(--light-on-surface-variant);
+}
+
+.hero-stack-pill {
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--light-surface-container-low);
+  border: 1px solid var(--light-outline-variant);
+  color: var(--light-primary);
+  white-space: nowrap;
+}

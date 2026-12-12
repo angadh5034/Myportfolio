@@ -1,0 +1,133 @@
+.contact-section-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-lowest);
+  padding: var(--gutter-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 768px) {
+  .contact-section-card {
+    padding: var(--gutter-xl);
+  }
+}
+
+.contact-grid {
+  --bs-gutter-x: var(--gutter-xl);
+  --bs-gutter-y: var(--gutter-xl);
+}
+
+.contact-info-col {
+  gap: var(--gutter-lg);
+}
+
+.contact-intro {
+  gap: var(--gutter-sm);
+}
+
+.contact-heading {
+  color: var(--light-on-surface);
+}
+
+.contact-description {
+  color: var(--light-on-surface-variant);
+  text-wrap: pretty;
+}
+
+.contact-details {
+  gap: var(--gutter-md);
+}
+
+.contact-detail-row {
+  gap: 12px;
+}
+
+.contact-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-default);
+  background-color: var(--light-surface-container-low);
+  border: 1px solid var(--light-outline-variant);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--light-primary);
+}
+
+.contact-detail-label {
+  color: var(--light-on-surface-variant);
+}
+
+.contact-detail-value {
+  color: var(--light-on-surface);
+}
+
+.contact-links-row {
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.contact-social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-default);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface-container-low);
+  color: var(--light-on-surface);
+  transition: border-color var(--duration-state-change) var(--ease-state-change),
+    color var(--duration-state-change) var(--ease-state-change);
+}
+
+.contact-social-btn:hover,
+.contact-social-btn:focus-visible {
+  border-color: var(--light-primary);
+  color: var(--light-primary);
+}
+
+.contact-form-grid {
+  --bs-gutter-x: var(--gutter-md);
+  --bs-gutter-y: var(--gutter-md);
+}
+
+.contact-field-label {
+  gap: 6px;
+}
+
+.contact-label-text {
+  color: var(--light-on-surface);
+}
+
+.contact-input {
+  border-radius: var(--radius-default);
+  border: 1px solid var(--light-outline-variant);
+  background-color: var(--light-surface);
+  padding: 10px 14px;
+  color: var(--light-on-surface);
+  transition: border-color var(--duration-state-change) var(--ease-state-change),
+    box-shadow var(--duration-state-change) var(--ease-state-change);
+}
+
+.contact-input::placeholder {
+  color: rgba(184, 181, 174, 0.65);
+}
+
+.contact-input:focus {
+  border-color: var(--light-primary);
+  box-shadow: 0 0 0 1px var(--light-primary);
+  outline: none;
+}
+
+.contact-form-grid .btn-portfolio-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.contact-status-success {
+  color: var(--light-secondary);
+}
+
+.contact-status-error {
+  color: var(--light-error);
+}
