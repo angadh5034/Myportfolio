@@ -48,7 +48,7 @@ a professional user interface.
 [![GitHub](https://img.shields.io/badge/GitHub-angadh5034-181717?style=for-the-badge&logo=github)](https://github.com/angadh5034)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Angadh%20Dhole-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angadh-dhole-7a141620b/)
 [![Email](https://img.shields.io/badge/Email-angadh5034%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angadh5034@gmail.com)
-[![Download Resume](https://img.shields.io/badge/Download%20Resume-PDF-F59E0B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](public/ANGADH_J_RESUME%20(2).pdf)
+[![Download Resume](https://img.shields.io/badge/Download%20Resume-PDF-F59E0B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](public/ANGADH_DHOLE_RESUME.pdf)
 
 </div>
 
@@ -120,7 +120,7 @@ I work with **Java**, **Spring Boot**, **React.js**, and **MySQL**. I enjoy buil
 - **GitHub:** [github.com/angadh5034](https://github.com/angadh5034)
 - **LinkedIn:** [linkedin.com/in/angadh-dhole-7a141620b](https://www.linkedin.com/in/angadh-dhole-7a141620b/)
 - **Email:** [angadh5034@gmail.com](mailto:angadh5034@gmail.com)
-- **Resume:** [Download Resume (PDF)](public/ANGADH_J_RESUME%20(2).pdf)
+- **Resume:** [Download Resume (PDF)](public/ANGADH_DHOLE_RESUME.pdf)
 
 ---
 

@@ -9,8 +9,8 @@ import Projects from './pages/Projects/Projects';
 import Education from './pages/Education/Education';
 import Contact from './pages/Contact/Contact';
 
-const RESUME_FILE_URL = '/ANGADH_J_RESUME%20(2).pdf';
-const RESUME_FILE_NAME = 'ANGADH_J_RESUME (2).pdf';
+const RESUME_FILE_URL = '/ANGADH_DHOLE_RESUME.pdf';
+const RESUME_FILE_NAME = 'ANGADH_DHOLE_RESUME.pdf';
 
 export default function App() {
   const [toastMessage, setToastMessage] = useState('');
