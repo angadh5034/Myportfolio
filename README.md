@@ -124,23 +124,3 @@ I work with **Java**, **Spring Boot**, **React.js**, and **MySQL**. I enjoy buil
 
 ---
 
-## ⚙️ Running This Portfolio Locally
-
-1. **Install dependencies**
-   ```bash
-   npm install
-   ```
-2. **Configure EmailJS environment variables** (copy `.env.example` to `.env.local` and fill in your credentials)
-   ```env
-   VITE_EMAILJS_SERVICE_ID=your_service_id
-   VITE_EMAILJS_TEMPLATE_ID=your_template_id
-   VITE_EMAILJS_PUBLIC_KEY=your_public_key
-   ```
-3. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-4. **Build for production**
-   ```bash
-   npm run build
-   ```
